@@ -1,0 +1,2 @@
+// Example free API (Open-Meteo)
+const BASE_URL = "https://api.open-meteo.com/v1/forecast";

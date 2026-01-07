@@ -1,0 +1,3 @@
+export const INCREAMENT = 'INCREAMENT';
+export const DECREAMENT = 'DECREAMENT';
+export const INCREAMENT_BY = 'INCREAMENT_BY';

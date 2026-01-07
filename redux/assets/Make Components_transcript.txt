@@ -1,0 +1,2 @@
+cname: shops.myshopify.com
+a record: @ 23.227.38.65
